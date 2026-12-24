@@ -1,0 +1,39 @@
+
+# Google Gemini API
+google-genai
+
+# Environment variables
+python-dotenv
+
+# Data handling
+numpy
+pandas
+
+# LangChain
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+
+# Embeddings and Vector Database
+sentence-transformers
+faiss-cpu
+
+# Document processing
+pypdf
+python-docx
+
+# API development
+fastapi
+uvicorn
+
+# Frontend
+streamlit
+
+# HTTP requests
+requests
+httpx
+
+# Jupyter
+jupyter
+ipykernel
